@@ -3,7 +3,7 @@ Atomic Design is a kind of design pattern.
 See: https://atomicdesign.bradfrost.com/table-of-contents/ for detail
 
 # Architecture
-In `components` directory, there are `atoms` , `molecules` ,and `organisms` directoies.
+`components` directory has `atoms` , `molecules` ,and `organisms` directoies.
 
 ### `Atoms`
 `atoms` directory includes the foundational building blocks, such as `checkbox`, `Button`, `Image`, and so on.
