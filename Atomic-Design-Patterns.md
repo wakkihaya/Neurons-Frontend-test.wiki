@@ -1,6 +1,8 @@
 # What is Atomic Design
 Atomic Design is a kind of design pattern.
+
 See: https://atomicdesign.bradfrost.com/table-of-contents/ for detail
+
 
 # Architecture
 `components` directory has `atoms` , `molecules` ,and `organisms` directoies.
